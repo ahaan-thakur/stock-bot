@@ -2690,6 +2690,26 @@
     }
   },
   "diecastsilkroad": {
+    "f347105c2f2d": {
+      "name": "Toyota Supra Max Orido - Red",
+      "url": "https://diecastsilkroad.com/products/pop-race-toyota-supra-max-orido-red?variant=63813186191441",
+      "price": "\u20b9 1,699"
+    },
+    "6f33a6bd3243": {
+      "name": "Pandem S15 - Purple",
+      "url": "https://diecastsilkroad.com/products/pop-race-pandem-nissan-silvia-s15-purple?variant=63813185699921",
+      "price": "\u20b9 1,699"
+    },
+    "fb7f91178996": {
+      "name": "LB-Super Silhouette RX7 (FD3S) - White/Blue",
+      "url": "https://diecastsilkroad.com/products/pop-race-lb-super-silhouette-mazda-rx7-fd3s-white-blue?variant=63813185470545",
+      "price": "\u20b9 1,699"
+    },
+    "f2feb6e38271": {
+      "name": "Pandem E30 Touring - White",
+      "url": "https://diecastsilkroad.com/products/pop-race-pandem-bmw-e30-touring-white?variant=63813184979025",
+      "price": "\u20b9 1,699"
+    },
     "0b3f96d5a420": {
       "name": "BMW M4 GT3 EVO #1 Paul Miller Racing 2025 IMSA Daytona 24 Hrs",
       "url": "https://diecastsilkroad.com/products/minigt-bmw-m4-gt3-evo-1-paul-miller-racing-daytona-24h-2025-blister?variant=63739028635729",
@@ -2699,16 +2719,6 @@
       "name": "BMW M4 GT3 EVO #1 Paul Miller Racing 2025 IMSA Daytona 24 Hrs",
       "url": "https://diecastsilkroad.com/products/minigt-bmw-m4-gt3-evo-1-paul-miller-racing-daytona-24h-2025-box?variant=63738722484305",
       "price": "\u20b9 1,599"
-    },
-    "dc325dfb9eec": {
-      "name": "Yangwang U9 Xtreme - Top Speed Record Edition",
-      "url": "https://diecastsilkroad.com/products/almost-real-yangwang-u9-xtreme-top-speed-record-edition?variant=63731035537489",
-      "price": "\u20b9 1,899"
-    },
-    "e0dad5b9b8f3": {
-      "name": "[SET] H. Tamura Collection (Sh\u016bsh\u014d) \u2013 The Final Chapter - Nissan GT-R NISMO 2024 & Fairlady Z NISMO",
-      "url": "https://diecastsilkroad.com/products/minigt-h-tamura-collection-shusho-the-final-chapter-set?variant=63718184386641",
-      "price": "\u20b9 2,999"
     }
   },
   "_baseline_done": true,
