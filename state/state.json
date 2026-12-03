@@ -2689,68 +2689,7 @@
       "category": "Pop Race"
     }
   },
-  "diecastsilkroad": {
-    "a94c1e89b00e": {
-      "name": "Koenigsegg Jesko Attack - Green/Black Accents",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-koenigsegg-jesko-attack-green-black-accents-blister?variant=63893593784401",
-      "price": "\u20b9 1,349"
-    },
-    "f48ff3903ba6": {
-      "name": "Koenigsegg Jesko Attack - Green/Black Accents",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-koenigsegg-jesko-attack-green-black-accents-box?variant=63893593555025",
-      "price": "\u20b9 1,249"
-    },
-    "76210fa14e9c": {
-      "name": "VERTEX Silvia (S14) - Pink",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-vertex-nissan-silvia-s14-pink-blister?variant=63893593489489",
-      "price": "\u20b9 1,549"
-    },
-    "6a0f6032ddd2": {
-      "name": "VERTEX Silvia (S14) - Pink",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-vertex-nissan-silvia-s14-pink-box?variant=63893593161809",
-      "price": "\u20b9 1,449"
-    },
-    "c24434d50561": {
-      "name": "URAS Skyline ER34 - 2006 D1 Spec Replica",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-uras-skyline-er34-2006-d1-spec-replica-blister?variant=63893593096273",
-      "price": "\u20b9 1,549"
-    },
-    "867cbaa759ea": {
-      "name": "URAS Skyline ER34 - 2006 D1 Spec Replica",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-uras-skyline-er34-2006-d1-spec-replica-box?variant=63893592899665",
-      "price": "\u20b9 1,449"
-    },
-    "fca1f5bb14b5": {
-      "name": "Mitsubishi Lancer Evolution - Hong Kong Beijing Rally 1993",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-mitsubishi-lancer-evolution-hong-kong-beijing-rally-1993-blister?variant=63893587525713",
-      "price": "\u20b9 1,549"
-    },
-    "476c82e9d7ce": {
-      "name": "Mitsubishi Lancer Evolution - Hong Kong Beijing Rally 1993",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-mitsubishi-lancer-evolution-hong-kong-beijing-rally-1993-box?variant=63893587132497",
-      "price": "\u20b9 1,449"
-    },
-    "359083e84883": {
-      "name": "Mitsubishi Lancer GSR Evolution VIII - Purple Metallic",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-mitsubishi-lancer-gsr-evolution-viii-purple-metallic-blister?variant=63893587066961",
-      "price": "\u20b9 1,249"
-    },
-    "5f211f11d0b2": {
-      "name": "Mitsubishi Lancer GSR Evolution VIII - Purple Metallic",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-mitsubishi-lancer-gsr-evolution-viii-purple-metallic-box?variant=63893586804817",
-      "price": "\u20b9 1,149"
-    },
-    "bc2f52be872f": {
-      "name": "Apollo Intensa Emozione - Blue",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-apollo-intensa-emozione-blue-blister?variant=63893586739281",
-      "price": "\u20b9 1,349"
-    },
-    "1334416e6d1f": {
-      "name": "Apollo Intensa Emozione - Blue",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-apollo-intensa-emozione-blue-box?variant=63893586313297",
-      "price": "\u20b9 1,249"
-    }
-  },
+  "diecastsilkroad": {},
   "_baseline_done": true,
   "_fprint_migrated": true
 }
