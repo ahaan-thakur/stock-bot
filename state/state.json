@@ -2690,6 +2690,46 @@
     }
   },
   "diecastsilkroad": {
+    "eeb1108706a9": {
+      "name": "Ferrari F80 - Giallo Modena",
+      "url": "https://diecastsilkroad.com/products/bbr-ferrari-f80-giallo-modena?variant=64198695813201",
+      "price": "\u20b9 2,399"
+    },
+    "e40288dd0d0b": {
+      "name": "Ferrari F40 - Rosso Corsa",
+      "url": "https://diecastsilkroad.com/products/bbr-ferrari-f40-rosso-corsa?variant=64198695747665",
+      "price": "\u20b9 2,399"
+    },
+    "5b007c23730d": {
+      "name": "Ferrari F50 - Rosso Corsa - Hard Top",
+      "url": "https://diecastsilkroad.com/products/bbr-ferrari-f50-rosso-corsa-hard-top?variant=64198695682129",
+      "price": "\u20b9 2,399"
+    },
+    "25cb50fde5df": {
+      "name": "Alfa Romeo 33 Stradale - Verde Montreal",
+      "url": "https://diecastsilkroad.com/products/bbr-alfa-romeo-33-stradale-verde-montreal?variant=64198695616593",
+      "price": "\u20b9 1,699"
+    },
+    "0dc0e12f5218": {
+      "name": "Hyundai STARIA Ambulance",
+      "url": "https://diecastsilkroad.com/products/minigt-hyundai-staria-ambulance?variant=64198647742545",
+      "price": "\u20b9 1,399"
+    },
+    "ceb74e4bcd69": {
+      "name": "Hyundai IONIQ 5 Taxi",
+      "url": "https://diecastsilkroad.com/products/minigt-hyundai-ioniq-5-taxi?variant=64198186041425",
+      "price": "\u20b9 1,299"
+    },
+    "0362e8091cf3": {
+      "name": "Hyundai Porter Box Truck DHL",
+      "url": "https://diecastsilkroad.com/products/minigt-hyundai-porter-box-truck-dhl?variant=64198160449617",
+      "price": "\u20b9 1,499"
+    },
+    "45ad01d54ac7": {
+      "name": "Nissan LB-Super Silhouette (S15) Silvia #555 Fausto Racing 2025 TDGP with Trophy",
+      "url": "https://diecastsilkroad.com/products/minigt-nissan-lb-super-silhouette-s15-silvia-555-fausto-racing-tdgp-2025-trophy?variant=64197728927825",
+      "price": "\u20b9 1,999"
+    },
     "46407cfe1ff2": {
       "name": "Nissan Skyline GT-R Mine's (R34) White - TE037 Wheels",
       "url": "https://diecastsilkroad.com/products/ignition-model-nissan-skyline-gt-r-mines-r34-white-te037-wheels?variant=63995625078865",
@@ -2698,16 +2738,6 @@
     "8d13e78391f5": {
       "name": "Nissan Skyline GT-R Mine's (R34) Silver",
       "url": "https://diecastsilkroad.com/products/ignition-model-nissan-skyline-gt-r-mines-r34-silver?variant=63995624161361",
-      "price": "\u20b9 2,399"
-    },
-    "cedd7898e640": {
-      "name": "RWB 997 Pink",
-      "url": "https://diecastsilkroad.com/products/ignition-model-rwb-997-pink-porsche-911-widebody?variant=63995624063057",
-      "price": "\u20b9 2,399"
-    },
-    "626c2dc29160": {
-      "name": "RWB 993 Orange",
-      "url": "https://diecastsilkroad.com/products/ignition-model-rwb-993-orange-porsche-911-widebody?variant=63995622981713",
       "price": "\u20b9 2,399"
     }
   },
