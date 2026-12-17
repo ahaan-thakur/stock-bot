@@ -2690,6 +2690,16 @@
     }
   },
   "diecastsilkroad": {
+    "1de583f78d4e": {
+      "name": "Dodge Charger \"Fast & Furious\" Dominic Toretto",
+      "url": "https://diecastsilkroad.com/products/minigt-dodge-charger-fast-furious-dominic-toretto-blister?variant=64284988866641",
+      "price": "\u20b9 1,499"
+    },
+    "3194612434f1": {
+      "name": "Honda S2000 VeilSide Millenium \"The Fast and the Furious\" Johnny Tran",
+      "url": "https://diecastsilkroad.com/products/minigt-honda-s2000-veilside-millenium-fast-and-furious-johnny-tran-blister?variant=64284988801105",
+      "price": "\u20b9 1,499"
+    },
     "b5901544c640": {
       "name": "Subaru WRX STI Geometric V1",
       "url": "https://diecastsilkroad.com/products/kaido-house-mini-gt-subaru-wrx-sti-geometric-v1?variant=64274852675665",
@@ -2739,11 +2749,6 @@
       "name": "Hyundai IONIQ 5 Taxi",
       "url": "https://diecastsilkroad.com/products/minigt-hyundai-ioniq-5-taxi?variant=64198186041425",
       "price": "\u20b9 1,299"
-    },
-    "0362e8091cf3": {
-      "name": "Hyundai Porter Box Truck DHL",
-      "url": "https://diecastsilkroad.com/products/minigt-hyundai-porter-box-truck-dhl?variant=64198160449617",
-      "price": "\u20b9 1,499"
     }
   },
   "_baseline_done": true,
