@@ -2690,6 +2690,36 @@
     }
   },
   "diecastsilkroad": {
+    "640efd311fe0": {
+      "name": "RWB 930 Cement Grey",
+      "url": "https://diecastsilkroad.com/products/inno64-rwb-930-cement-grey-porsche-911-turbo-widebody?variant=64312856510545",
+      "price": "\u20b9 2,199"
+    },
+    "6cb725a4dac9": {
+      "name": "LB Silhouette WORKS GT 35GT-RR",
+      "url": "https://diecastsilkroad.com/products/inno64-lb-silhouette-works-gt-nissan-35gt-rr?variant=64312856412241",
+      "price": "\u20b9 2,299"
+    },
+    "3c714a8dd64c": {
+      "name": "DARWIN PRO R35 \"LIFETIME\" WBK",
+      "url": "https://diecastsilkroad.com/products/inno64-darwinpro-nissan-gt-r-r35-lifetime-wbk?variant=64312856346705",
+      "price": "\u20b9 2,149"
+    },
+    "ee03566ddc1c": {
+      "name": "PANDEM ROCKET BUNNY \"POCKET BUNNY R34\" Blue",
+      "url": "https://diecastsilkroad.com/products/inno64-pandem-pocket-bunny-r34-blue-suzuki-twin-mini-r34?variant=64312853626961",
+      "price": "\u20b9 2,149"
+    },
+    "8f8ab3d1e7a4": {
+      "name": "LIBERTY WALK KAIDO WORKS R32",
+      "url": "https://diecastsilkroad.com/products/inno64-liberty-walk-kaido-works-nissan-skyline-r32?variant=64312853528657",
+      "price": "\u20b9 2,299"
+    },
+    "e8a9b7ced79e": {
+      "name": "LB-WORKS 512TR Red",
+      "url": "https://diecastsilkroad.com/products/inno64-liberty-walk-lb-works-ferrari-512tr-red?variant=64312853430353",
+      "price": "\u20b9 2,299"
+    },
     "8ddd388fcb2d": {
       "name": "LB-Super Silhouette 15 - White/Pink",
       "url": "https://diecastsilkroad.com/products/pop-race-lb-super-silhouette-15-white-pink?variant=64311749378129",
@@ -2719,31 +2749,6 @@
       "name": "Honda DC2 Type-R - Championship White",
       "url": "https://diecastsilkroad.com/products/pop-race-honda-dc2-type-r-championship-white?variant=64311746822225",
       "price": "\u20b9 1,699"
-    },
-    "5bf802ba74c1": {
-      "name": "RWB Collection Vol.02 - The Southern Series - Hobby Box",
-      "url": "https://diecastsilkroad.com/products/tarmac-cards-rwb-collection-vol-02-the-southern-series-hobby-box?variant=64288166281297",
-      "price": "\u20b9 4,599"
-    },
-    "7d3035b43f7a": {
-      "name": "Porsche 911 (992.2) GT3 - Acid Green",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-porsche-911-992-2-gt3-acid-green-box?variant=64288166084689",
-      "price": "\u20b9 2,749"
-    },
-    "0d977de8ba67": {
-      "name": "Porsche 911 (992.2) Carrera 4 GTS Convertible - Speedy Yellow",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-porsche-911-992-2-carrera-4-gts-convertible-speedy-yellow-box?variant=64288165888081",
-      "price": "\u20b9 2,749"
-    },
-    "34e1a09ded4f": {
-      "name": "Toyota Hiace Wagon Custom - Cinnamoroll",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-toyota-hiace-wagon-custom-cinnamoroll-box?variant=64288165757009",
-      "price": "\u20b9 2,349"
-    },
-    "febb99b32e75": {
-      "name": "Ferrari F40 GTE - 24h of Le Mans 1996",
-      "url": "https://diecastsilkroad.com/products/tarmac-works-ferrari-f40-gte-24h-of-le-mans-1996-box?variant=64288165527633",
-      "price": "\u20b9 2,349"
     }
   },
   "_baseline_done": true,
