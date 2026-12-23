@@ -2689,73 +2689,7 @@
       "category": "Pop Race"
     }
   },
-  "diecastsilkroad": {
-    "bfd937c12f58": {
-      "name": "LB-KAIDO WORKS R32 Skyline - Buzz Lightyear",
-      "url": "https://diecastsilkroad.com/products/lb-kaido-works-r32-skyline-buzz-lightyear?variant=64354896740433",
-      "price": "\u20b9 2,399"
-    },
-    "640efd311fe0": {
-      "name": "RWB 930 Cement Grey",
-      "url": "https://diecastsilkroad.com/products/inno64-rwb-930-cement-grey-porsche-911-turbo-widebody?variant=64312856510545",
-      "price": "\u20b9 2,199"
-    },
-    "6cb725a4dac9": {
-      "name": "LB Silhouette WORKS GT 35GT-RR",
-      "url": "https://diecastsilkroad.com/products/inno64-lb-silhouette-works-gt-nissan-35gt-rr?variant=64312856412241",
-      "price": "\u20b9 2,299"
-    },
-    "3c714a8dd64c": {
-      "name": "DARWIN PRO R35 \"LIFETIME\" WBK",
-      "url": "https://diecastsilkroad.com/products/inno64-darwinpro-nissan-gt-r-r35-lifetime-wbk?variant=64312856346705",
-      "price": "\u20b9 2,149"
-    },
-    "ee03566ddc1c": {
-      "name": "PANDEM ROCKET BUNNY \"POCKET BUNNY R34\" Blue",
-      "url": "https://diecastsilkroad.com/products/inno64-pandem-pocket-bunny-r34-blue-suzuki-twin-mini-r34?variant=64312853626961",
-      "price": "\u20b9 2,149"
-    },
-    "8f8ab3d1e7a4": {
-      "name": "LIBERTY WALK KAIDO WORKS R32",
-      "url": "https://diecastsilkroad.com/products/inno64-liberty-walk-kaido-works-nissan-skyline-r32?variant=64312853528657",
-      "price": "\u20b9 2,299"
-    },
-    "e8a9b7ced79e": {
-      "name": "LB-WORKS 512TR Red",
-      "url": "https://diecastsilkroad.com/products/inno64-liberty-walk-lb-works-ferrari-512tr-red?variant=64312853430353",
-      "price": "\u20b9 2,299"
-    },
-    "8ddd388fcb2d": {
-      "name": "LB-Super Silhouette 15 - White/Pink",
-      "url": "https://diecastsilkroad.com/products/pop-race-lb-super-silhouette-15-white-pink?variant=64311749378129",
-      "price": "\u20b9 1,699"
-    },
-    "99948ae396da": {
-      "name": "Pandem Pocket Bunny 34 - White",
-      "url": "https://diecastsilkroad.com/products/pop-race-pandem-pocket-bunny-34-white?variant=64311748460625",
-      "price": "\u20b9 1,699"
-    },
-    "083bc9aa549c": {
-      "name": "LB-ER34 Super Silhouette - White/Yellow",
-      "url": "https://diecastsilkroad.com/products/pop-race-lb-er34-super-silhouette-white-yellow?variant=64311748395089",
-      "price": "\u20b9 1,699"
-    },
-    "2293d9b6f8ec": {
-      "name": "Mercedes-AMG GT3 Evo - Uno Racing No.71 China GT Race 1",
-      "url": "https://diecastsilkroad.com/products/pop-race-mercedes-amg-gt3-evo-uno-racing-no-71-china-gt-race-1?variant=64311747805265",
-      "price": "\u20b9 1,699"
-    },
-    "a100350598c7": {
-      "name": "Honda DC5 Type-R - Championship White",
-      "url": "https://diecastsilkroad.com/products/pop-race-honda-dc5-type-r-championship-white?variant=64311747706961",
-      "price": "\u20b9 1,699"
-    },
-    "7a1a8f31a86f": {
-      "name": "Honda DC2 Type-R - Championship White",
-      "url": "https://diecastsilkroad.com/products/pop-race-honda-dc2-type-r-championship-white?variant=64311746822225",
-      "price": "\u20b9 1,699"
-    }
-  },
+  "diecastsilkroad": {},
   "_baseline_done": true,
   "_fprint_migrated": true
 }
