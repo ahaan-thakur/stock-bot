@@ -2689,73 +2689,7 @@
       "category": "Pop Race"
     }
   },
-  "diecastsilkroad": {
-    "b91080a85a66": {
-      "name": "Toyota Corolla Levin (AE86) White with LED",
-      "url": "https://diecastsilkroad.com/products/kyosho-toyota-corolla-levin-ae86-white-led?variant=64590397997137",
-      "price": "\u20b9 2,399"
-    },
-    "dccc2f7c05fd": {
-      "name": "Nissan LB-Super Silhouette (S15) Silvia Red - Retro Liberty Walk",
-      "url": "https://diecastsilkroad.com/products/minigt-nissan-lb-super-silhouette-s15-silvia-red-retro-liberty-walk-blister?variant=64590136639569",
-      "price": "\u20b9 1,499"
-    },
-    "8732c45184a1": {
-      "name": "Nissan LB-Super Silhouette (S15) Silvia Red - Retro Liberty Walk",
-      "url": "https://diecastsilkroad.com/products/minigt-nissan-lb-super-silhouette-s15-silvia-red-retro-liberty-walk-box?variant=64590136574033",
-      "price": "\u20b9 1,349"
-    },
-    "5e0e48a0a17f": {
-      "name": "Honda Super-One Platinum White Pearl",
-      "url": "https://diecastsilkroad.com/products/minigt-honda-super-one-platinum-white-pearl-blister?variant=64590136508497",
-      "price": "\u20b9 1,349"
-    },
-    "06919d4b559a": {
-      "name": "Honda Super-One Platinum White Pearl",
-      "url": "https://diecastsilkroad.com/products/minigt-honda-super-one-platinum-white-pearl-box?variant=64590136410193",
-      "price": "\u20b9 1,199"
-    },
-    "9867319bf644": {
-      "name": "Lamborghini Countach 25th Anniversary Blu Acapulco Metallic",
-      "url": "https://diecastsilkroad.com/products/minigt-lamborghini-countach-25th-anniversary-blu-acapulco-metallic-blister?variant=64590136082513",
-      "price": "\u20b9 1,349"
-    },
-    "c0fbd1e0b671": {
-      "name": "Lamborghini Countach 25th Anniversary Blu Acapulco Metallic",
-      "url": "https://diecastsilkroad.com/products/minigt-lamborghini-countach-25th-anniversary-blu-acapulco-metallic-box?variant=64590135984209",
-      "price": "\u20b9 1,199"
-    },
-    "89f903e8bceb": {
-      "name": "BMW Z8 Hellrot",
-      "url": "https://diecastsilkroad.com/products/minigt-bmw-z8-hellrot-blister?variant=64590122745937",
-      "price": "\u20b9 1,499"
-    },
-    "5f7a09f9fa04": {
-      "name": "BMW Z8 Hellrot",
-      "url": "https://diecastsilkroad.com/products/minigt-bmw-z8-hellrot-box?variant=64590122614865",
-      "price": "\u20b9 1,349"
-    },
-    "8f8c743b2624": {
-      "name": "Lamborghini Revuelto Verde Citrea Matt",
-      "url": "https://diecastsilkroad.com/products/minigt-lamborghini-revuelto-verde-citrea-matt-blister?variant=64590122516561",
-      "price": "\u20b9 1,349"
-    },
-    "679901f3e76e": {
-      "name": "Lamborghini Revuelto Verde Citrea Matt",
-      "url": "https://diecastsilkroad.com/products/minigt-lamborghini-revuelto-verde-citrea-matt-box?variant=64590121566289",
-      "price": "\u20b9 1,199"
-    },
-    "1907a2750a5c": {
-      "name": "Toyota Alphard 40 KUHL Metallic Green",
-      "url": "https://diecastsilkroad.com/products/minigt-toyota-alphard-40-kuhl-metallic-green-blister?variant=64590121467985",
-      "price": "\u20b9 1,499"
-    },
-    "31f1b401a5d5": {
-      "name": "Toyota Alphard 40 KUHL Metallic Green",
-      "url": "https://diecastsilkroad.com/products/minigt-toyota-alphard-40-kuhl-metallic-green-box?variant=64590121369681",
-      "price": "\u20b9 1,349"
-    }
-  },
+  "diecastsilkroad": {},
   "_baseline_done": true,
   "_fprint_migrated": true
 }
